@@ -1,0 +1,12 @@
+# S7 PLC MCP Server Dependencies
+# Pinned versions to ensure compatibility
+python-snap7==3.0.0
+mcp==1.27.0
+pydantic>=2.11.0,<3.0.0
+httpx>=0.27.1
+anyio>=4.5
+starlette>=0.27
+uvicorn>=0.31.1
+jsonschema>=4.20.0
+sse-starlette>=1.6.1
+typing-extensions>=4.9.0

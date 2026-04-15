@@ -1,0 +1,11 @@
+{
+  "s7-plc": {
+    "command": "python",
+    "args": ["s7_mcp_server.py"],
+    "env": {
+      "PLC_IP": "192.168.1.188",
+      "PLC_RACK": "0",
+      "PLC_SLOT": "1"
+    }
+  }
+}
